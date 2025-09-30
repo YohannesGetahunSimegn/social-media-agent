@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS social_ai_db;
+USE social_ai_db;
+
+CREATE TABLE IF NOT EXISTS posts (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  content TEXT NOT NULL,
+  scheduled_at DATETIME,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
