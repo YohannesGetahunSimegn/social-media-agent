@@ -1,0 +1,14 @@
+:root{ --bg:#f7f8fb; --card:#fff; --accent:#1f6feb; --muted:#666; }
+body{ font-family: Inter, system-ui, Arial; background:var(--bg); margin:0; color:#111; }
+.nav{ background:var(--card); padding:16px; border-bottom:1px solid #eee; }
+.nav h1{ margin:0; font-size:20px; }
+.container{ max-width:1100px; margin:20px auto; padding:16px; }
+.card{ background:var(--card); padding:16px; border-radius:8px; box-shadow:0 1px 4px rgba(20,20,40,0.04); margin-bottom:16px;}
+.form input, .form textarea, .form select { width:100%; padding:8px; margin:6px 0; border:1px solid #ddd; border-radius:6px;}
+.form button{ background:var(--accent); color:white; padding:8px 12px; border:0; border-radius:6px; cursor:pointer;}
+.grid{ display:grid; grid-template-columns: 1fr 1fr; gap:16px; margin-top:12px; }
+.post{ border-top:1px dashed #eee; padding:12px 0; }
+.controls button{ margin-left:6px; }
+.meta{ color:var(--muted);}
+.small{ font-size:12px; color:#888;}
+.preview{ margin-top:12px; background:#fafbff; padding:12px; border-radius:6px;}
